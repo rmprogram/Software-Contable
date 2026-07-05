@@ -1,0 +1,37 @@
+# ── Base de datos y datos reales del negocio (NUNCA subir a GitHub) ──────────
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+db/respaldos/*
+!db/respaldos/.gitkeep
+db/certs/
+db/__init__.pyc
+
+# ── Certificados HTTPS del scanner (se regeneran solos, son por PC) ─────────
+*.crt
+*.key
+*.pem
+
+# ── Compilados / cachés de Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# ── Salidas de PyInstaller / NSIS (se regeneran con CONSTRUIR_EXE.bat) ──────
+build/
+dist/
+*.spec.bak
+SisContab_Instalador.exe
+
+# ── Entornos virtuales ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Archivos de editor / sistema operativo ──────────────────────────────────
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
